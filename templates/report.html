@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Report: {{ filename }}</h2>
+<div class="mb-3">
+    <a href="/history" class="btn btn-secondary">Back to History</a>
+    <a href="/export/csv/{{ filename }}" class="btn btn-success">Export CSV</a>
+    <a href="/export/pdf/{{ filename }}" class="btn btn-danger">Export PDF</a>
+</div>
+
+{% if items %}
+<div class="table-responsive">
+    <table class="table table-bordered">
+        <thead>
+            <tr>
+                <th>URL</th>
+                <th>Pattern Matched</th>
+                <th>Content Snippet</th>
+                <th>Timestamp</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for item in items %}
+            <tr>
+                <td><a href="{{ item.url }}" target="_blank">{{ item.url }}</a></td>
+                <td><span class="badge bg-warning text-dark">{{ item.pattern }}</span></td>
+                <td><code>{{ item.match }}</code></td>
+                <td>{{ item.timestamp }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+{% else %}
+<div class="alert alert-success">No CUI items found in this scan.</div>
+{% endif %}
+{% endblock %}

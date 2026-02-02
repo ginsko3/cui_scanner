@@ -1,0 +1,626 @@
+[
+    {
+        "url": "https://caai.ai.uky.edu",
+        "pattern": "awards",
+        "match": "awards",
+        "timestamp": "2025-11-26 12:38:35"
+    },
+    {
+        "url": "https://caai.ai.uky.edu",
+        "pattern": "cat",
+        "match": "CAT",
+        "timestamp": "2025-11-26 12:38:35"
+    },
+    {
+        "url": "https://caai.ai.uky.edu",
+        "pattern": "cat",
+        "match": "CAT",
+        "timestamp": "2025-11-26 12:38:35"
+    },
+    {
+        "url": "https://caai.ai.uky.edu",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:35"
+    },
+    {
+        "url": "https://caai.ai.uky.edu",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:35"
+    },
+    {
+        "url": "https://caai.ai.uky.edu#content",
+        "pattern": "awards",
+        "match": "awards",
+        "timestamp": "2025-11-26 12:38:36"
+    },
+    {
+        "url": "https://caai.ai.uky.edu#content",
+        "pattern": "cat",
+        "match": "CAT",
+        "timestamp": "2025-11-26 12:38:36"
+    },
+    {
+        "url": "https://caai.ai.uky.edu#content",
+        "pattern": "cat",
+        "match": "CAT",
+        "timestamp": "2025-11-26 12:38:36"
+    },
+    {
+        "url": "https://caai.ai.uky.edu#content",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:36"
+    },
+    {
+        "url": "https://caai.ai.uky.edu#content",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:36"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/",
+        "pattern": "awards",
+        "match": "awards",
+        "timestamp": "2025-11-26 12:38:37"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/",
+        "pattern": "cat",
+        "match": "CAT",
+        "timestamp": "2025-11-26 12:38:37"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/",
+        "pattern": "cat",
+        "match": "CAT",
+        "timestamp": "2025-11-26 12:38:37"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:37"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:37"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/#page-top",
+        "pattern": "awards",
+        "match": "awards",
+        "timestamp": "2025-11-26 12:38:38"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/#page-top",
+        "pattern": "cat",
+        "match": "CAT",
+        "timestamp": "2025-11-26 12:38:38"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/#page-top",
+        "pattern": "cat",
+        "match": "CAT",
+        "timestamp": "2025-11-26 12:38:38"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/#page-top",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:38"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/#page-top",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:38"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/services/",
+        "pattern": "cat",
+        "match": "CAT",
+        "timestamp": "2025-11-26 12:38:38"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/services/",
+        "pattern": "cat",
+        "match": "CAT",
+        "timestamp": "2025-11-26 12:38:38"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/services/",
+        "pattern": "cat",
+        "match": "CAT",
+        "timestamp": "2025-11-26 12:38:38"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/services/classify/",
+        "pattern": "cat",
+        "match": "CAT",
+        "timestamp": "2025-11-26 12:38:39"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/services/classify/",
+        "pattern": "cat",
+        "match": "CAT",
+        "timestamp": "2025-11-26 12:38:39"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/services/classify/",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:39"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/services/classify/",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:39"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/services/classify/",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:39"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/services/classify/",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:39"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/services/classify/",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:39"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/services/classify/",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:39"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/services/classify/",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:39"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/services/classify/",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:39"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/services/llm-factory/",
+        "pattern": "cat",
+        "match": "CAT",
+        "timestamp": "2025-11-26 12:38:40"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/services/llm-factory/",
+        "pattern": "cat",
+        "match": "CAT",
+        "timestamp": "2025-11-26 12:38:40"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/services/llm-factory/",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:40"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/services/llm-factory/",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:40"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/services/llm-factory/",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:40"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/services/llm-factory/",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:40"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/services/cat-talk/",
+        "pattern": "cat",
+        "match": "CAT",
+        "timestamp": "2025-11-26 12:38:41"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/services/cat-talk/",
+        "pattern": "cat",
+        "match": "CAT",
+        "timestamp": "2025-11-26 12:38:41"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/services/cat-talk/",
+        "pattern": "cat",
+        "match": "CAT",
+        "timestamp": "2025-11-26 12:38:41"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/services/cat-talk/",
+        "pattern": "cat",
+        "match": "CAT",
+        "timestamp": "2025-11-26 12:38:41"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/services/cat-talk/",
+        "pattern": "cat",
+        "match": "CAT",
+        "timestamp": "2025-11-26 12:38:41"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/services/cat-talk/",
+        "pattern": "cat",
+        "match": "CAT",
+        "timestamp": "2025-11-26 12:38:41"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/services/cat-talk/",
+        "pattern": "cat",
+        "match": "CAT",
+        "timestamp": "2025-11-26 12:38:41"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/services/cat-talk/",
+        "pattern": "cat",
+        "match": "CAT",
+        "timestamp": "2025-11-26 12:38:41"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/services/cat-talk/",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:41"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/services/cat-talk/",
+        "pattern": "cat",
+        "match": "CAT",
+        "timestamp": "2025-11-26 12:38:41"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/services/cat-talk/",
+        "pattern": "cat",
+        "match": "CAT",
+        "timestamp": "2025-11-26 12:38:41"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/services/cat-talk/",
+        "pattern": "cat",
+        "match": "CAT",
+        "timestamp": "2025-11-26 12:38:41"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/services/smartstate/",
+        "pattern": "cat",
+        "match": "CAT",
+        "timestamp": "2025-11-26 12:38:42"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/services/smartstate/",
+        "pattern": "cat",
+        "match": "CAT",
+        "timestamp": "2025-11-26 12:38:42"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/services/smartstate/",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:42"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/services/smartstate/",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:42"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/about-us/",
+        "pattern": "cat",
+        "match": "CAT",
+        "timestamp": "2025-11-26 12:38:43"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/about-us/",
+        "pattern": "cat",
+        "match": "CAT",
+        "timestamp": "2025-11-26 12:38:43"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/about-us/",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:43"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/about-us/",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:43"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/about-us/our-team/",
+        "pattern": "cat",
+        "match": "CAT",
+        "timestamp": "2025-11-26 12:38:44"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/about-us/our-team/",
+        "pattern": "cat",
+        "match": "CAT",
+        "timestamp": "2025-11-26 12:38:44"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/about-us/our-team/",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:44"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/about-us/our-team/",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:44"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/about-us/our-team/",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:44"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/about-us/our-team/",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:44"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/about-us/our-team/",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:44"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/about-us/our-team/",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:44"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/about-us/our-team/",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:44"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/about-us/our-team/",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:44"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/about-us/our-team/",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:44"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/about-us/our-team/",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:44"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/about-us/our-team/",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:44"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/about-us/our-team/",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:44"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/about-us/our-team/",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:44"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/about-us/our-team/",
+        "pattern": "cat",
+        "match": "CAT",
+        "timestamp": "2025-11-26 12:38:44"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/about-us/our-team/",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:44"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/about-us/our-team/",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:44"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/about-us/our-team/",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:44"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/about-us/our-team/",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:44"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/about-us/our-team/",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:44"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/about-us/our-team/",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:44"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/about-us/our-team/",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:44"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/about-us/our-team/",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:44"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/about-us/our-team/",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:44"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/about-us/our-team/",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:44"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/about-us/our-team/",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:44"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/about-us/our-team/",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:44"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/about-us/our-team/",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:44"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/about-us/our-team/",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:44"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/about-us/our-team/",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:44"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/about-us/our-team/",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:44"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/about-us/our-team/",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:44"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/about-us/our-team/",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:44"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/about-us/our-team/",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:44"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/about-us/collaborators/",
+        "pattern": "cat",
+        "match": "CAT",
+        "timestamp": "2025-11-26 12:38:45"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/about-us/collaborators/",
+        "pattern": "cat",
+        "match": "CAT",
+        "timestamp": "2025-11-26 12:38:45"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/about-us/collaborators/",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:45"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/about-us/collaborators/",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:45"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/about-us/collaborators/",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:45"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/about-us/news-and-events/",
+        "pattern": "cat",
+        "match": "CAT",
+        "timestamp": "2025-11-26 12:38:46"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/about-us/news-and-events/",
+        "pattern": "cat",
+        "match": "CAT",
+        "timestamp": "2025-11-26 12:38:46"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/about-us/news-and-events/",
+        "pattern": "cat",
+        "match": "cat",
+        "timestamp": "2025-11-26 12:38:46"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/contact-us/",
+        "pattern": "cat",
+        "match": "CAT",
+        "timestamp": "2025-11-26 12:38:47"
+    },
+    {
+        "url": "https://caai.ai.uky.edu/contact-us/",
+        "pattern": "cat",
+        "match": "CAT",
+        "timestamp": "2025-11-26 12:38:47"
+    }
+]

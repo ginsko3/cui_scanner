@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Settings</h2>
+
+<div class="card mb-4">
+    <div class="card-header">Manage CUI Patterns</div>
+    <div class="card-body">
+        <form action="/settings" method="post" class="row g-3">
+            <input type="hidden" name="action" value="add">
+            <div class="col-auto">
+                <input type="text" class="form-control" name="pattern" placeholder="Enter new pattern" required>
+            </div>
+            <div class="col-auto">
+                <button type="submit" class="btn btn-primary mb-3">Add Pattern</button>
+            </div>
+        </form>
+
+        <ul class="list-group mt-3">
+            {% for pattern in patterns %}
+            <li class="list-group-item d-flex justify-content-between align-items-center">
+                {{ pattern }}
+                <form action="/settings" method="post" style="display:inline;">
+                    <input type="hidden" name="action" value="remove">
+                    <input type="hidden" name="pattern" value="{{ pattern }}">
+                    <button type="submit" class="btn btn-danger btn-sm">Remove</button>
+                </form>
+            </li>
+            {% endfor %}
+        </ul>
+    </div>
+</div>
+{% endblock %}

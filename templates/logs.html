@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Audit Logs</h2>
+<div class="card bg-dark text-light">
+    <div class="card-body">
+        <pre style="max-height: 600px; overflow-y: auto;">{{ log_content }}</pre>
+    </div>
+</div>
+{% endblock %}

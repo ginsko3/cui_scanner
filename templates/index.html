@@ -1,0 +1,179 @@
+{% extends "base.html" %}
+
+{% block content %}
+<!-- Dashboard Stats -->
+<div class="row mb-4">
+    <div class="col-md-6">
+        <div class="card text-white bg-primary mb-3">
+            <div class="card-header">Total Scans</div>
+            <div class="card-body">
+                <h5 class="card-title display-4">{{ total_scans }}</h5>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-6">
+        <div class="card text-white bg-success mb-3">
+            <div class="card-header">Total Findings</div>
+            <div class="card-body">
+                <h5 class="card-title display-4">{{ total_findings }}</h5>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- New Scan Form -->
+<div class="card mb-4">
+    <div class="card-header">
+        Start New Scan
+    </div>
+    <div class="card-body">
+        <form id="scanForm" onsubmit="startScan(event)">
+            <div class="mb-3">
+                <label for="scan_type" class="form-label">Scan Type</label>
+                <select class="form-select" id="scan_type" name="scan_type" onchange="toggleFields()">
+                    <option value="crawl">Standard Web Crawl</option>
+                    <option value="dork">Google Dork Scan</option>
+                </select>
+            </div>
+            <div class="mb-3">
+                <label for="target" class="form-label">Target (URL or Domain)</label>
+                <input type="text" class="form-control" id="target" name="target"
+                    placeholder="http://example.com or example.com" required>
+            </div>
+            <div class="mb-3" id="depth-group">
+                <label for="depth" class="form-label">Crawl Depth</label>
+                <input type="number" class="form-control" id="depth" name="depth" value="1" min="0" max="10">
+                <div class="form-text">Depth 0 scans only the target page. Depth 1 scans target + linked pages.</div>
+            </div>
+            <button type="submit" class="btn btn-primary" id="startBtn">Start Scan</button>
+        </form>
+    </div>
+</div>
+
+<!-- Progress Section -->
+<div class="card" id="progressCard" style="display: none;">
+    <div class="card-header">
+        Scan Progress
+    </div>
+    <div class="card-body">
+        <h5 class="card-title" id="progressStatus">Initializing...</h5>
+        <div class="progress mb-3">
+            <div class="progress-bar progress-bar-striped progress-bar-animated" role="progressbar" id="progressBar"
+                style="width: 0%" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
+        </div>
+        <p class="card-text" id="progressMessage">Please wait...</p>
+    </div>
+</div>
+
+<script>
+    function toggleFields() {
+        const type = document.getElementById('scan_type').value;
+        const depthGroup = document.getElementById('depth-group');
+        if (type === 'dork') {
+            depthGroup.style.display = 'none';
+            document.getElementById('target').placeholder = "example.com";
+        } else {
+            depthGroup.style.display = 'block';
+            document.getElementById('target').placeholder = "http://example.com";
+        }
+    }
+
+    async function startScan(event) {
+        event.preventDefault();
+
+        const form = document.getElementById('scanForm');
+        const formData = new FormData(form);
+        const startBtn = document.getElementById('startBtn');
+        const progressCard = document.getElementById('progressCard');
+        const progressBar = document.getElementById('progressBar');
+        const progressStatus = document.getElementById('progressStatus');
+        const progressMessage = document.getElementById('progressMessage');
+
+        // Disable button and show progress
+        startBtn.disabled = true;
+        progressCard.style.display = 'block';
+        progressBar.style.width = '0%';
+        progressStatus.innerText = 'Starting...';
+        progressMessage.innerText = 'Initializing scan...';
+
+        try {
+            const response = await fetch('/scan', {
+                method: 'POST',
+                body: formData
+            });
+
+            const data = await response.json();
+
+            if (data.error) {
+                alert(data.error);
+                startBtn.disabled = false;
+                progressCard.style.display = 'none';
+                return;
+            }
+
+            const scanId = data.scan_id;
+            pollStatus(scanId);
+
+        } catch (error) {
+            console.error('Error:', error);
+            alert('Failed to start scan');
+            startBtn.disabled = false;
+            progressCard.style.display = 'none';
+        }
+    }
+
+    async function pollStatus(scanId) {
+        const progressBar = document.getElementById('progressBar');
+        const progressStatus = document.getElementById('progressStatus');
+        const progressMessage = document.getElementById('progressMessage');
+        const startBtn = document.getElementById('startBtn');
+
+        const interval = setInterval(async () => {
+            try {
+                const response = await fetch(`/status/${scanId}`);
+                const statusData = await response.json();
+
+                if (statusData.error) {
+                    clearInterval(interval);
+                    alert(statusData.error);
+                    startBtn.disabled = false;
+                    return;
+                }
+
+                // Update UI
+                if (statusData.progress !== undefined) {
+                    // For crawl, we might not have a percentage, so we might need to handle that.
+                    // But dorker sends percentage. Scanner sends count.
+                    // Let's assume scanner sends count and we just show it as text or indeterminate bar if > 100?
+                    // Or we can just animate the bar if we don't know the max.
+                    // For now, let's just use the value directly if it's <= 100, else 100.
+
+                    let percentage = statusData.progress;
+                    if (percentage > 100) percentage = 100; // Cap at 100 for bar
+
+                    progressBar.style.width = `${percentage}%`;
+                    progressBar.setAttribute('aria-valuenow', percentage);
+                }
+
+                progressStatus.innerText = statusData.status.toUpperCase();
+                progressMessage.innerText = statusData.message;
+
+                if (statusData.status === 'completed') {
+                    clearInterval(interval);
+                    progressBar.style.width = '100%';
+                    progressBar.classList.remove('progress-bar-animated');
+                    progressMessage.innerHTML = `Scan complete! <a href="${statusData.report_url}" class="btn btn-success btn-sm">View Report</a>`;
+                    startBtn.disabled = false;
+                } else if (statusData.status === 'failed') {
+                    clearInterval(interval);
+                    progressBar.classList.add('bg-danger');
+                    startBtn.disabled = false;
+                }
+
+            } catch (error) {
+                console.error('Polling error:', error);
+            }
+        }, 1000);
+    }
+</script>
+{% endblock %}

@@ -1,0 +1,20 @@
+[
+    {
+        "url": "http://localhost:8000",
+        "pattern": "Controlled Unclassified Information",
+        "match": "Controlled Unclassified Information",
+        "timestamp": "2025-11-26 12:28:16"
+    },
+    {
+        "url": "http://localhost:8000",
+        "pattern": "Distribution Statement [A-F]",
+        "match": "DISTRIBUTION STATEMENT A",
+        "timestamp": "2025-11-26 12:28:16"
+    },
+    {
+        "url": "http://localhost:8000/page2",
+        "pattern": "FOUO",
+        "match": "FOUO",
+        "timestamp": "2025-11-26 12:28:17"
+    }
+]

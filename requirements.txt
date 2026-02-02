@@ -1,0 +1,6 @@
+requests
+beautifulsoup4
+flask
+googlesearch-python
+tenacity
+reportlab
